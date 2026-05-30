@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Output folders
+plots/
+
+# MacOS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Python packaging
+dist/
+build/
+*.egg-info/
+
+# Logs
+*.log
