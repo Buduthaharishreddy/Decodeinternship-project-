@@ -1,76 +1,93 @@
-Titanic — End-to-end Data Science Project
+<!-- PROJECT HEADER -->
+<h1 align="center">Decode Internship — Titanic: End-to-End Data Science Project</h1>
 
-**Overview:**
-- Guided implementation of the 5 Decodelabs tasks using the Titanic dataset. Covers data collection, cleaning, EDA, visualization, and a simple predictive model (Random Forest).
+<p align="center">
+	<a href="#overview"><strong>Overview</strong></a>
+	· <a href="#features">Features</a>
+	· <a href="#run">Run</a>
+	· <a href="#screenshots">Screenshots</a>
+	· <a href="#license">License</a>
+</p>
 
-**Highlights:**
-- Ready-to-run Python script with clear, commented steps.
-- Saved plots demonstrating EDA and model insights.
-- Small, reproducible example suitable for learning and portfolio use.
+![Hero image](assets/hero_pairplot.png)
 
-**Prerequisites**
-- Python 3.8+ (recommended) installed on your system.
-- (Optional) Create and activate a virtual environment.
+## Overview
 
-**Install dependencies**
+This repository contains a compact, well-documented implementation of the five Decodelabs data-science tasks using the Titanic dataset. It is designed as a learning-first project you can run locally, convert into a Jupyter notebook, or extend for your portfolio.
+
+## Features
+
+- Task-based, step-by-step script: data loading, cleaning, EDA, visualization, and a simple predictive model (RandomForest).
+- Clean, reproducible code and example outputs (images in `/assets`).
+- Quick to run: uses the built-in Titanic dataset from `seaborn`.
+
+## Run (Quick start)
+
+1. Install dependencies:
 ```bash
-python -m pip install -r decodelabs_titanic_project/requirements.txt
+python -m pip install -r requirements.txt
+```
+2. Run the script:
+```bash
+python titanic_project.py
 ```
 
-**Run the project**
+Output images are saved to `plots/` at runtime; example images are provided in `assets/` for the README.
+
+## Screenshots
+
+Survival counts:
+
+![Survival counts](assets/survival_counts.png)
+
+Age distribution:
+
+![Age distribution](assets/age_distribution.png)
+
+Feature importances:
+
+![Feature importances](assets/feature_importances.png)
+
+## Project Structure
+
+- `titanic_project.py` — step-by-step script implementing Tasks 1–5.
+- `requirements.txt` — Python dependencies.
+- `assets/` — example images for the README.
+
+## Convert to Notebook (optional)
+
+Install `jupytext` and convert:
 ```bash
-python decodelabs_titanic_project/titanic_project.py
+pip install jupytext
+jupytext --to notebook titanic_project.py
 ```
-The script prints progress for each Decodelabs task and saves plots into `decodelabs_titanic_project/plots/`.
 
-**Project Structure**
-- [decodelabs_titanic_project/titanic_project.py](decodelabs_titanic_project/titanic_project.py) — step-by-step implementation of Tasks 1–5.
-- [decodelabs_titanic_project/requirements.txt](decodelabs_titanic_project/requirements.txt) — dependencies.
-- [decodelabs_titanic_project/plots/](decodelabs_titanic_project/plots/) — output directory generated at runtime.
+## How to upload to GitHub (step-by-step)
 
-**Mapping to Decodelabs Tasks**
-- Task 1 — Data Collection & Understanding: dataset loading and initial inspection.
-- Task 2 — Data Cleaning & Preprocessing: missing value handling and encoding.
-- Task 3 — Exploratory Data Analysis (EDA): target counts and correlations.
-- Task 4 — Data Visualization: saved charts illustrating distributions and relationships.
-- Task 5 — Predictive Model or Insight: a RandomForest classifier with evaluation metrics.
-
-**Results (example run)**
-- Typical test accuracy: ~0.80 (RandomForest on the cleaned Titanic subset). Check console output for the classification report and confusion matrix.
-
-**Convert to Jupyter Notebook**
-If you prefer interactive exploration, convert the script to a notebook:
-```bash
-pip install nbformat
-python -m pip install jupytext
-jupytext --to notebook decodelabs_titanic_project/titanic_project.py
-```
-
-**How to deploy to GitHub**
-1. Initialize a local repository, add files, and commit:
-```bash
+1. Create a new repository on GitHub named `Decodeinternship-project` (do not initialize with a README).
+2. Push your local repo (PowerShell):
+```powershell
 cd "D:/Decodelabs Internships/decodelabs_titanic_project"
-git init
-git add .
-git commit -m "Initial: Titanic end-to-end project"
-```
-2. Create a remote repo on GitHub (web UI or `gh` CLI):
-```bash
-gh repo create <your-username>/decodelabs-titanic-project --public --source=. --push
-```
-Or create the repo on github.com and then add the remote and push:
-```bash
-git remote add origin https://github.com/<your-username>/decodelabs-titanic-project.git
+git remote remove origin 2>$null || $null
+git remote add origin https://github.com/Buduthaharishreddy/Decodeinternship-project.git
 git branch -M main
 git push -u origin main
 ```
 
-**Contributing & Next Steps**
-- Convert to a notebook and add interactive visualizations.
-- Add model selection, cross-validation, and hyperparameter tuning.
-- Replace dataset with your own and document feature choices.
+Authentication:
+- HTTPS: use a Personal Access Token (PAT) as the password when prompted.
+- SSH: add an SSH key to GitHub and use the SSH remote URL.
 
-**License**
-This project is licensed under the MIT License — see [decodelabs_titanic_project/LICENSE](decodelabs_titanic_project/LICENSE) for details.
+## Next steps / Ideas
 
-Enjoy — use this as a learning scaffold and portfolio piece. If you want, I can create the GitHub repo for you or run the git commands here (you'll need to authenticate). 
+- Add cross-validation and hyperparameter tuning (GridSearchCV).
+- Expand feature engineering and create an interactive notebook with widgets.
+- Add GitHub Actions to run a simple lint or tests on push.
+
+## License
+
+This project is MIT licensed — see `LICENSE`.
+
+---
+
+If you want, I can now create the `Decodeinternship-project` repository on GitHub and push these changes for you (I will need a PAT or `gh` authentication). Otherwise run the push commands above and tell me when it's done so I can verify and add CI.
